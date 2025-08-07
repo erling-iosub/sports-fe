@@ -5,14 +5,11 @@
     "production": [
       "default",
       "!{projectRoot}/.eslintrc.json",
-      "!{projectRoot}/eslint.config.mjs",
-      "!{projectRoot}/**/?(*.)+(spec|test).[jt]s?(x)?(.snap)",
-      "!{projectRoot}/tsconfig.spec.json",
-      "!{projectRoot}/src/test-setup.[jt]s"
+      "!{projectRoot}/eslint.config.mjs"
     ],
     "sharedGlobals": ["{workspaceRoot}/.github/workflows/ci.yml"]
   },
-  "nxCloudId": "6893524d6e5cf56a113b2a87",
+  "nxCloudId": "68948f788bb419546b15ca06",
   "plugins": [
     {
       "plugin": "@nx/js/typescript",
@@ -40,23 +37,19 @@
       }
     },
     {
-      "plugin": "@nx/eslint/plugin",
+      "plugin": "@nx/webpack/plugin",
       "options": {
-        "targetName": "lint"
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "previewTargetName": "preview",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
       }
     },
     {
-      "plugin": "@nx/vite/plugin",
+      "plugin": "@nx/eslint/plugin",
       "options": {
-        "buildTargetName": "build",
-        "testTargetName": "test",
-        "serveTargetName": "serve",
-        "devTargetName": "dev",
-        "previewTargetName": "preview",
-        "serveStaticTargetName": "serve-static",
-        "typecheckTargetName": "typecheck",
-        "buildDepsTargetName": "build-deps",
-        "watchDepsTargetName": "watch-deps"
+        "targetName": "lint"
       }
     }
   ],
@@ -66,7 +59,7 @@
         "babel": true,
         "style": "scss",
         "linter": "eslint",
-        "bundler": "vite"
+        "bundler": "webpack"
       },
       "component": {
         "style": "scss"
@@ -75,13 +68,6 @@
         "style": "scss",
         "linter": "eslint"
       }
-    }
-  },
-  "targetDefaults": {
-    "@nx/esbuild:esbuild": {
-      "cache": true,
-      "dependsOn": ["^build"],
-      "inputs": ["production", "^production"]
     }
   }
 }

@@ -1,8 +1,8 @@
-import SimpleButton from "./components/simple-button";
+// Uncomment this line to use CSS modules
 import styles from './app.module.scss';
+import SimpleButton from './components/simple-button';
 
-
-export function App() {
+export default function App() {
   return (
     <div className={styles.pageContainer}>
 
@@ -36,5 +36,3 @@ export function App() {
   )
     ;
 }
-
-export default App;

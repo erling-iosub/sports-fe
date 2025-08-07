@@ -1,46 +1,9 @@
 {
-  "name": "@sports-magnifier/sports-runway",
+  "name": "@sports-fe/sports-runway",
   "version": "0.0.1",
   "private": true,
   "nx": {
     "targets": {
-      "build": {
-        "executor": "@nx/esbuild:esbuild",
-        "outputs": [
-          "{options.outputPath}"
-        ],
-        "defaultConfiguration": "production",
-        "options": {
-          "platform": "node",
-          "outputPath": "dist",
-          "format": [
-            "cjs"
-          ],
-          "bundle": false,
-          "main": "src/main.ts",
-          "tsConfig": "tsconfig.app.json",
-          "assets": [
-            "src/assets"
-          ],
-          "esbuildOptions": {
-            "sourcemap": true,
-            "outExtension": {
-              ".js": ".js"
-            }
-          }
-        },
-        "configurations": {
-          "development": {},
-          "production": {
-            "esbuildOptions": {
-              "sourcemap": false,
-              "outExtension": {
-                ".js": ".js"
-              }
-            }
-          }
-        }
-      },
       "serve": {
         "continuous": true,
         "executor": "@nx/js:node",
@@ -49,15 +12,15 @@
           "build"
         ],
         "options": {
-          "buildTarget": "@sports-magnifier/sports-runway:build",
+          "buildTarget": "@sports-fe/sports-runway:build",
           "runBuildTargetDependencies": false
         },
         "configurations": {
           "development": {
-            "buildTarget": "@sports-magnifier/sports-runway:build:development"
+            "buildTarget": "@sports-fe/sports-runway:build:development"
           },
           "production": {
-            "buildTarget": "@sports-magnifier/sports-runway:build:production"
+            "buildTarget": "@sports-fe/sports-runway:build:production"
           }
         }
       }
