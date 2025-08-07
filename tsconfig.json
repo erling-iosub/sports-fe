@@ -7,10 +7,7 @@
       "path": "./apps/sports-magnifier"
     },
     {
-      "path": "./apps/sports-magnifier/sports-runway"
-    },
-    {
       "path": "./apps/sports-runway"
-    }
+    },
   ]
 }
