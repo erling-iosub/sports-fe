@@ -1,1 +1,64 @@
 /* Your styles goes here. */
+.button {
+  margin-right: 1rem;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-1px);
+  }
+
+  &:last-child {
+    margin-right: 0;
+  }
+}
+
+
+.pageContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.heroSection {
+  width: 100%;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+
+.mainAreasContainer {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  flex-direction: column; /* Stack on mobile */
+}
+
+.mainAreaLeft {
+  flex: 1;
+  padding: 1rem;
+  background-color: #e9ecef;
+}
+
+.mainAreaRight {
+  flex: 1;
+  padding: 1rem;
+  background-color: #dee2e6;
+}
+
+.bottomSection {
+  width: 100%;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+
+/* Desktop responsive */
+@media (min-width: 768px) {
+  .mainAreasContainer {
+    flex-direction: row; /* Side by side on desktop */
+  }
+}

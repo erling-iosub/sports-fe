@@ -8,11 +8,11 @@ import {
   type LinksFunction,
 } from 'react-router';
 
-import { AppNav } from './app-nav';
+import {MainNav} from './main-nav';
 
 export const meta: MetaFunction = () => [
   {
-    title: 'New Nx React Router App',
+    title: 'Sports Magnifier',
   },
 ];
 
@@ -38,8 +38,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body>
-        <AppNav />
+      <body suppressHydrationWarning={true}>
+      <MainNav/>
         {children}
         <ScrollRestoration />
         <Scripts />
