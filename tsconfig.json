@@ -7,7 +7,16 @@
       "path": "./apps/sports-magnifier"
     },
     {
-      "path": "./apps/sports-runway"
+      "path": "./sports-runway-e2e"
     },
+    {
+      "path": "./sports-runway"
+    },
+    {
+      "path": "./apps/sports-runway-e2e"
+    },
+    {
+      "path": "./apps/sports-runway"
+    }
   ]
 }
